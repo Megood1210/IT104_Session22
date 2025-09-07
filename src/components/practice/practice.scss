@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container {
+  position: relative;
+  background: pink;
+  margin-left: 500px;
+  height: 500px;
+  padding-top: 50px;
+    .card {
+      width: 320px;
+      background: #ef4444;
+      color: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-left: 100px;
+      width: 400px;
+      height: 400px;
+      .title {
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 5px;
+      }
+      .subtitle {
+        font-size: 12px;
+        opacity: 0.8;
+        margin-bottom: 20px;
+      }
+      .todo-item {
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        button {
+          border: none;
+          cursor: pointer;
+          font-size: 14px;
+          color: white;
+        } 
+      }
+      .todo-item.done  {
+        span{
+            text-decoration: line-through;
+            opacity: 0.6;
+          }
+      }
+      .toggle {
+        font-size: 12px;
+        margin-left: 180px;
+        display: flex;
+        align-items: center;
+      }
+      .add {
+        input{
+          flex: 1;
+          padding: 6px;
+          border: none;
+          border-radius: 4px; 
+          margin-right: 10px;
+          width: 220px;
+        }
+        .add-btn {
+          padding: 6px 12px;
+          border: 1px solid white;
+          background-color: #ef4444;
+          color: white;
+          border-radius: 4px;
+        }
+      }
+    }
+}
